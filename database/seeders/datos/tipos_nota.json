@@ -1,0 +1,2149 @@
+[
+ {
+  "clave": "historia_clinica",
+  "nombre": "Historia clínica",
+  "numeral_nom": "6.1",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "_interrogatorio",
+    "etiqueta": "Interrogatorio",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "grupo_etnico",
+    "etiqueta": "Grupo étnico (en su caso)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "heredofamiliares",
+    "etiqueta": "Antecedentes heredo-familiares",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "personales_patologicos",
+    "etiqueta": "Antecedentes personales patológicos (incluye uso y dependencia de tabaco, alcohol y otras sustancias)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "personales_no_patologicos",
+    "etiqueta": "Antecedentes personales no patológicos",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "perinatales",
+    "etiqueta": "Antecedentes perinatales (en pacientes pediátricos)",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "gineco_obstetricos",
+    "etiqueta": "Antecedentes gineco-obstétricos (en mujeres)",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "padecimiento_actual",
+    "etiqueta": "Padecimiento actual (incluye tratamientos previos convencionales, alternativos y tradicionales)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "aparatos_sistemas",
+    "etiqueta": "Interrogatorio por aparatos y sistemas",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "_exploracion",
+    "etiqueta": "Exploración física",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "habitus_exterior",
+    "etiqueta": "Habitus exterior",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "signos_vitales",
+    "etiqueta": "Signos vitales (temperatura, tensión arterial, frecuencia cardiaca y respiratoria)",
+    "tipo": "signos",
+    "requerido": true
+   },
+   {
+    "campo": "peso_talla",
+    "etiqueta": "Peso y talla",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "cabeza",
+    "etiqueta": "Cabeza",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "cuello",
+    "etiqueta": "Cuello",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "torax",
+    "etiqueta": "Tórax",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "abdomen",
+    "etiqueta": "Abdomen",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "miembros",
+    "etiqueta": "Miembros",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "genitales",
+    "etiqueta": "Genitales",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "_resultado",
+    "etiqueta": "Resultados, diagnóstico y plan",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "resultados_estudios",
+    "etiqueta": "Resultados previos y actuales de estudios de laboratorio, gabinete y otros",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos o problemas clínicos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   },
+   {
+    "campo": "tratamiento",
+    "etiqueta": "Indicación terapéutica",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 2,
+  "orden": 1,
+  "activo": true
+ },
+ {
+  "clave": "nota_urgencias",
+  "nombre": "Nota inicial de urgencias",
+  "numeral_nom": "7.1",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "signos_vitales",
+    "etiqueta": "Signos vitales",
+    "tipo": "signos",
+    "requerido": true
+   },
+   {
+    "campo": "motivo_atencion",
+    "etiqueta": "Motivo de la atención",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "resumen_interrogatorio",
+    "etiqueta": "Resumen del interrogatorio",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "exploracion_fisica",
+    "etiqueta": "Exploración física y estado mental",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "resultados_estudios",
+    "etiqueta": "Resultados relevantes de estudios",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos o problemas clínicos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "tratamiento",
+    "etiqueta": "Tratamiento",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 2,
+  "activo": true
+ },
+ {
+  "clave": "nota_ingreso",
+  "nombre": "Nota de ingreso a hospitalización",
+  "numeral_nom": "8.1",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "signos_vitales",
+    "etiqueta": "Signos vitales",
+    "tipo": "signos",
+    "requerido": true
+   },
+   {
+    "campo": "resumen_interrogatorio",
+    "etiqueta": "Resumen del interrogatorio",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "exploracion_fisica",
+    "etiqueta": "Exploración física y estado mental",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "resultados_estudios",
+    "etiqueta": "Resultados de estudios",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos o problemas clínicos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "tratamiento",
+    "etiqueta": "Tratamiento",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 3,
+  "activo": true
+ },
+ {
+  "clave": "nota_evolucion",
+  "nombre": "Nota de evolución",
+  "numeral_nom": "6.2",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "signos_vitales",
+    "etiqueta": "Signos vitales",
+    "tipo": "signos",
+    "requerido": true
+   },
+   {
+    "campo": "evolucion",
+    "etiqueta": "Evolución y actualización del cuadro clínico",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "resultados_estudios",
+    "etiqueta": "Resultados relevantes de estudios",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos o problemas clínicos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "tratamiento",
+    "etiqueta": "Tratamiento e indicaciones médicas",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 4,
+  "activo": true
+ },
+ {
+  "clave": "nota_interconsulta",
+  "nombre": "Nota de interconsulta",
+  "numeral_nom": "6.3",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "motivo_interconsulta",
+    "etiqueta": "Motivo de la interconsulta",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "criterios_diagnosticos",
+    "etiqueta": "Criterios diagnósticos",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "plan_estudios",
+    "etiqueta": "Plan de estudios",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "sugerencias",
+    "etiqueta": "Sugerencias diagnósticas y de tratamiento",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos",
+    "tipo": "diagnosticos",
+    "requerido": false
+   }
+  ],
+  "version": 1,
+  "orden": 5,
+  "activo": true
+ },
+ {
+  "clave": "nota_referencia",
+  "nombre": "Nota de referencia / traslado",
+  "numeral_nom": "6.4",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "establecimiento_receptor",
+    "etiqueta": "Establecimiento receptor",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "motivo_envio",
+    "etiqueta": "Motivo de envío",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "resumen_clinico",
+    "etiqueta": "Resumen clínico",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Impresión diagnóstica",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "terapeutica_empleada",
+    "etiqueta": "Terapéutica empleada",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 6,
+  "activo": true
+ },
+ {
+  "clave": "nota_preoperatoria",
+  "nombre": "Nota preoperatoria",
+  "numeral_nom": "8.5",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "fecha_cirugia",
+    "etiqueta": "Fecha de la cirugía",
+    "tipo": "fecha",
+    "requerido": true
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnóstico",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "plan_quirurgico",
+    "etiqueta": "Plan quirúrgico",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "tipo_intervencion",
+    "etiqueta": "Tipo de intervención quirúrgica",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "riesgo_quirurgico",
+    "etiqueta": "Riesgo quirúrgico",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "cuidados_preoperatorios",
+    "etiqueta": "Cuidados y plan terapéutico preoperatorios",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 7,
+  "activo": true
+ },
+ {
+  "clave": "nota_preanestesica",
+  "nombre": "Nota preanestésica",
+  "numeral_nom": "8.6",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "valoracion_clinica",
+    "etiqueta": "Evaluación clínica del paciente",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "riesgo_anestesico",
+    "etiqueta": "Riesgo anestésico (ASA)",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "ASA I",
+     "ASA II",
+     "ASA III",
+     "ASA IV",
+     "ASA V",
+     "ASA VI"
+    ]
+   },
+   {
+    "campo": "tipo_anestesia",
+    "etiqueta": "Tipo de anestesia",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "plan_anestesico",
+    "etiqueta": "Plan anestésico",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 8,
+  "activo": true
+ },
+ {
+  "clave": "nota_postoperatoria",
+  "nombre": "Nota postoperatoria",
+  "numeral_nom": "8.7",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "diagnostico_preoperatorio",
+    "etiqueta": "Diagnóstico preoperatorio",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "operacion_planeada",
+    "etiqueta": "Operación planeada",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "operacion_realizada",
+    "etiqueta": "Operación realizada",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnóstico postoperatorio",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "descripcion_tecnica",
+    "etiqueta": "Descripción de la técnica quirúrgica",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "hallazgos",
+    "etiqueta": "Hallazgos transoperatorios",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "conteo_gasas",
+    "etiqueta": "Reporte del conteo de gasas y compresas",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "incidentes",
+    "etiqueta": "Incidentes y accidentes",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "sangrado",
+    "etiqueta": "Cuantificación de sangrado",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "estudios_transoperatorios",
+    "etiqueta": "Estudios transoperatorios",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "equipo_quirurgico",
+    "etiqueta": "Ayudante, instrumentista, anestesiólogo y circulante",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "estado_postquirurgico",
+    "etiqueta": "Estado postquirúrgico inmediato",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "plan_manejo",
+    "etiqueta": "Plan de manejo y tratamiento postoperatorio",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "piezas_patologia",
+    "etiqueta": "Envío de piezas o biopsias a patología",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 9,
+  "activo": true
+ },
+ {
+  "clave": "nota_egreso",
+  "nombre": "Nota de egreso",
+  "numeral_nom": "8.8",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "motivo_egreso",
+    "etiqueta": "Motivo del egreso",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Mejoría",
+     "Curación",
+     "Alta voluntaria",
+     "Traslado",
+     "Máximo beneficio",
+     "Defunción"
+    ]
+   },
+   {
+    "campo": "reingreso",
+    "etiqueta": "Reingreso por la misma afección en el año",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí"
+    ]
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos finales",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "resumen_evolucion",
+    "etiqueta": "Resumen de la evolución y estado actual",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "manejo_estancia",
+    "etiqueta": "Manejo durante la estancia hospitalaria",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "problemas_pendientes",
+    "etiqueta": "Problemas clínicos pendientes",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "plan_tratamiento",
+    "etiqueta": "Plan de manejo y tratamiento",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "recomendaciones",
+    "etiqueta": "Recomendaciones para la vigilancia ambulatoria",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "factores_riesgo",
+    "etiqueta": "Atención de factores de riesgo (incluye tabaquismo, alcoholismo y otras adicciones)",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   },
+   {
+    "campo": "causa_defuncion",
+    "etiqueta": "En caso de defunción: causas de la muerte (según el certificado de defunción)",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "necropsia",
+    "etiqueta": "En caso de defunción: ¿se solicitó y se llevó a cabo necropsia hospitalaria?",
+    "tipo": "opciones",
+    "requerido": false,
+    "opciones": [
+     "No se solicitó",
+     "Se solicitó y se realizó",
+     "Se solicitó y no se autorizó"
+    ]
+   }
+  ],
+  "version": 2,
+  "orden": 10,
+  "activo": true
+ },
+ {
+  "clave": "hoja_enfermeria",
+  "nombre": "Hoja de enfermería",
+  "numeral_nom": "9.1",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "habitus_exterior",
+    "etiqueta": "Habitus exterior",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "signos_vitales",
+    "etiqueta": "Signos vitales",
+    "tipo": "signos",
+    "requerido": true
+   },
+   {
+    "campo": "procedimientos",
+    "etiqueta": "Procedimientos realizados",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "valoracion_dolor",
+    "etiqueta": "Valoración del dolor (EVA 0-10)",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ]
+   },
+   {
+    "campo": "riesgo_caidas",
+    "etiqueta": "Nivel de riesgo de caídas",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Bajo",
+     "Mediano",
+     "Alto"
+    ]
+   },
+   {
+    "campo": "observaciones",
+    "etiqueta": "Observaciones",
+    "tipo": "texto_largo",
+    "requerido": false
+   }
+  ],
+  "version": 1,
+  "orden": 11,
+  "activo": true
+ },
+ {
+  "clave": "nota_consulta",
+  "nombre": "Nota de consulta externa",
+  "numeral_nom": "6.2",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "signos_vitales",
+    "etiqueta": "Signos vitales",
+    "tipo": "signos",
+    "requerido": true
+   },
+   {
+    "campo": "evolucion",
+    "etiqueta": "Evolución y actualización del cuadro clínico (incluye tabaco, alcohol y otras sustancias)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "resultados_estudios",
+    "etiqueta": "Resultados relevantes de estudios solicitados previamente",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos o problemas clínicos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   },
+   {
+    "campo": "tratamiento",
+    "etiqueta": "Tratamiento e indicaciones médicas (medicamentos con dosis, vía y periodicidad)",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 12,
+  "activo": true
+ },
+ {
+  "clave": "nota_neonatologica",
+  "nombre": "Nota neonatológica",
+  "numeral_nom": "NOM-007-SSA2-2016",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "_nacimiento",
+    "etiqueta": "Nacimiento",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "fecha_hora_nacimiento",
+    "etiqueta": "Fecha y hora de nacimiento",
+    "tipo": "fecha_hora",
+    "requerido": true
+   },
+   {
+    "campo": "via_nacimiento",
+    "etiqueta": "Vía de nacimiento",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Parto eutócico",
+     "Parto distócico",
+     "Cesárea"
+    ]
+   },
+   {
+    "campo": "sexo_rn",
+    "etiqueta": "Sexo",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Femenino",
+     "Masculino",
+     "Indeterminado"
+    ]
+   },
+   {
+    "campo": "pinzamiento",
+    "etiqueta": "Pinzamiento del cordón umbilical",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "reanimacion",
+    "etiqueta": "Reanimación neonatal (pasos realizados)",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "_valoracion",
+    "etiqueta": "Valoración",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "apgar_1",
+    "etiqueta": "Apgar al minuto",
+    "tipo": "numero",
+    "requerido": true,
+    "min": 0,
+    "max": 10
+   },
+   {
+    "campo": "apgar_5",
+    "etiqueta": "Apgar a los 5 minutos",
+    "tipo": "numero",
+    "requerido": true,
+    "min": 0,
+    "max": 10
+   },
+   {
+    "campo": "silverman",
+    "etiqueta": "Silverman-Andersen",
+    "tipo": "numero",
+    "requerido": true,
+    "min": 0,
+    "max": 10
+   },
+   {
+    "campo": "capurro",
+    "etiqueta": "Edad gestacional por Capurro",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "semanas",
+    "min": 20,
+    "max": 45
+   },
+   {
+    "campo": "_somatometria",
+    "etiqueta": "Somatometría y signos vitales",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "peso",
+    "etiqueta": "Peso",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "g",
+    "min": 300,
+    "max": 7000
+   },
+   {
+    "campo": "talla",
+    "etiqueta": "Talla",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "cm",
+    "min": 20,
+    "max": 70
+   },
+   {
+    "campo": "perimetro_cefalico",
+    "etiqueta": "Perímetro cefálico",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "cm",
+    "min": 15,
+    "max": 50
+   },
+   {
+    "campo": "perimetro_toracico",
+    "etiqueta": "Perímetro torácico",
+    "tipo": "numero",
+    "requerido": false,
+    "unidad": "cm",
+    "min": 15,
+    "max": 50
+   },
+   {
+    "campo": "signos_rn",
+    "etiqueta": "Signos vitales del recién nacido (FC, FR, temperatura)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "exploracion_fisica",
+    "etiqueta": "Exploración física",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "_procedimientos",
+    "etiqueta": "Procedimientos",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "profilaxis_oftalmica",
+    "etiqueta": "Profilaxis oftálmica",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No"
+    ]
+   },
+   {
+    "campo": "vitamina_k",
+    "etiqueta": "Vitamina K",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No"
+    ]
+   },
+   {
+    "campo": "vacunas",
+    "etiqueta": "Vacunas aplicadas (BCG, hepatitis B)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "tamiz",
+    "etiqueta": "Tamiz neonatal (metabólico, auditivo, cardiaco)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "lactancia",
+    "etiqueta": "Apego inmediato e inicio de lactancia materna",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "_plan",
+    "etiqueta": "Diagnóstico y plan",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos o problemas clínicos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   },
+   {
+    "campo": "plan",
+    "etiqueta": "Plan de manejo",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 13,
+  "activo": true
+ },
+ {
+  "clave": "nota_defuncion",
+  "nombre": "Nota de defunción",
+  "numeral_nom": "10.1.5",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "fecha_hora_defuncion",
+    "etiqueta": "Fecha y hora de la defunción",
+    "tipo": "fecha_hora",
+    "requerido": true
+   },
+   {
+    "campo": "resumen_evolucion",
+    "etiqueta": "Resumen de la evolución",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "maniobras",
+    "etiqueta": "Maniobras de reanimación y respuesta",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "_causas",
+    "etiqueta": "Causas de la muerte (como en el certificado de defunción)",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "causa_a",
+    "etiqueta": "a) Enfermedad o estado patológico que produjo la muerte directamente",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "causa_b",
+    "etiqueta": "b) Debido a (causa antecedente)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "causa_c",
+    "etiqueta": "c) Debido a (causa antecedente)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "causa_d",
+    "etiqueta": "d) Causa básica",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "otros_estados",
+    "etiqueta": "Otros estados patológicos significativos que contribuyeron a la muerte",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "folio_certificado",
+    "etiqueta": "Folio del certificado de defunción",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "_avisos",
+    "etiqueta": "Avisos",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "necropsia",
+    "etiqueta": "Necropsia hospitalaria",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No se solicitó",
+     "Se solicitó y se realizó",
+     "Se solicitó y no se autorizó"
+    ]
+   },
+   {
+    "campo": "notificacion_mp",
+    "etiqueta": "Notificación al Ministerio Público",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No aplica",
+     "Sí, se notificó"
+    ]
+   },
+   {
+    "campo": "vigilancia_epidemiologica",
+    "etiqueta": "Causa de muerte sujeta a vigilancia epidemiológica",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí, se reportó"
+    ]
+   },
+   {
+    "campo": "familiar_informado",
+    "etiqueta": "Familiar informado (nombre y parentesco)",
+    "tipo": "texto",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 14,
+  "activo": true
+ },
+ {
+  "clave": "resumen_clinico",
+  "nombre": "Resumen clínico",
+  "numeral_nom": "4.10",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "solicitado_por",
+    "etiqueta": "Solicitado por (paciente, familiar, aseguradora o autoridad)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "padecimiento_actual",
+    "etiqueta": "Padecimiento actual",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "diagnosticos",
+    "etiqueta": "Diagnósticos",
+    "tipo": "diagnosticos",
+    "requerido": true
+   },
+   {
+    "campo": "tratamiento",
+    "etiqueta": "Tratamientos",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "evolucion",
+    "etiqueta": "Evolución",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "estudios",
+    "etiqueta": "Estudios de laboratorio y gabinete",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "pronostico",
+    "etiqueta": "Pronóstico",
+    "tipo": "pronostico",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 15,
+  "activo": true
+ },
+ {
+  "clave": "registro_anestesico",
+  "nombre": "Registro anestésico",
+  "numeral_nom": "NOM-006-SSA3-2011",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "_tiempos",
+    "etiqueta": "Tiempos",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "inicio_anestesia",
+    "etiqueta": "Inicio de la anestesia",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "inicio_cirugia",
+    "etiqueta": "Inicio de la cirugía",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "fin_cirugia",
+    "etiqueta": "Término de la cirugía",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "fin_anestesia",
+    "etiqueta": "Término de la anestesia",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "_tecnica",
+    "etiqueta": "Técnica",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "tecnica",
+    "etiqueta": "Técnica anestésica",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "posicion",
+    "etiqueta": "Posición del paciente",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "via_aerea",
+    "etiqueta": "Manejo de la vía aérea",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "monitoreo",
+    "etiqueta": "Monitoreo empleado",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "_transanestesico",
+    "etiqueta": "Transanestésico",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "medicamentos",
+    "etiqueta": "Medicamentos administrados (dosis, vía y hora)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "signos_transanestesicos",
+    "etiqueta": "Signos vitales transanestésicos (por intervalos)",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "liquidos",
+    "etiqueta": "Líquidos y hemoderivados administrados",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "sangrado",
+    "etiqueta": "Sangrado cuantificado",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "ml",
+    "min": 0,
+    "max": 20000
+   },
+   {
+    "campo": "diuresis",
+    "etiqueta": "Diuresis",
+    "tipo": "numero",
+    "requerido": false,
+    "unidad": "ml",
+    "min": 0,
+    "max": 20000
+   },
+   {
+    "campo": "balance",
+    "etiqueta": "Balance hídrico",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "incidentes",
+    "etiqueta": "Incidentes y accidentes",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 16,
+  "activo": true
+ },
+ {
+  "clave": "nota_postanestesica",
+  "nombre": "Nota postanestésica",
+  "numeral_nom": "NOM-006-SSA3-2011",
+  "area": "medico",
+  "campos": [
+   {
+    "campo": "medicamentos",
+    "etiqueta": "Medicamentos utilizados",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "duracion",
+    "etiqueta": "Duración de la anestesia",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "incidentes",
+    "etiqueta": "Incidentes y accidentes atribuibles a la anestesia",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "sangre_soluciones",
+    "etiqueta": "Cantidad de sangre o soluciones aplicadas",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "aldrete",
+    "etiqueta": "Valoración de Aldrete al salir de quirófano",
+    "tipo": "numero",
+    "requerido": false,
+    "min": 0,
+    "max": 10
+   },
+   {
+    "campo": "estado_clinico",
+    "etiqueta": "Estado clínico del paciente al egresar de quirófano",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "plan",
+    "etiqueta": "Plan de manejo y tratamiento inmediato",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 17,
+  "activo": true
+ },
+ {
+  "clave": "nota_enfermeria",
+  "nombre": "Nota de enfermería",
+  "numeral_nom": "9.1",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "hora_reporte",
+    "etiqueta": "Hora",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "cuidados",
+    "etiqueta": "Cuidados de enfermería",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "nota",
+    "etiqueta": "Nota de enfermería (estado del paciente, procedimientos realizados y observaciones)",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 20,
+  "activo": true
+ },
+ {
+  "clave": "nota_transfusion",
+  "nombre": "Nota de transfusión",
+  "numeral_nom": "NOM-253-SSA1-2012",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "_pre",
+    "etiqueta": "Pre-transfusional",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "fecha_transfusion",
+    "etiqueta": "Fecha de transfusión",
+    "tipo": "fecha",
+    "requerido": true
+   },
+   {
+    "campo": "unidades",
+    "etiqueta": "Número de unidades",
+    "tipo": "numero",
+    "requerido": true,
+    "min": 1,
+    "max": 20
+   },
+   {
+    "campo": "contenido",
+    "etiqueta": "Contenido (cantidad)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "ml",
+    "min": 1,
+    "max": 5000
+   },
+   {
+    "campo": "folio",
+    "etiqueta": "Folio de la unidad",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "componente",
+    "etiqueta": "Componente sanguíneo",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Paquete globular",
+     "Plasma",
+     "Crioprecipitado",
+     "Aféresis"
+    ]
+   },
+   {
+    "campo": "hemoglobina",
+    "etiqueta": "Hemoglobina",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "g/dl",
+    "min": 1,
+    "max": 25
+   },
+   {
+    "campo": "hematocrito",
+    "etiqueta": "Hematocrito",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "%",
+    "min": 5,
+    "max": 75
+   },
+   {
+    "campo": "grupo",
+    "etiqueta": "Grupo sanguíneo y Rh",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "O+",
+     "O-",
+     "A+",
+     "A-",
+     "B+",
+     "B-",
+     "AB+",
+     "AB-"
+    ]
+   },
+   {
+    "campo": "pre_ta",
+    "etiqueta": "Presión arterial (pre)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "pre_fc",
+    "etiqueta": "Frecuencia cardiaca (pre)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "lpm",
+    "min": 20,
+    "max": 250
+   },
+   {
+    "campo": "pre_temp",
+    "etiqueta": "Temperatura (pre)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "°C",
+    "min": 30,
+    "max": 43
+   },
+   {
+    "campo": "hora_inicio",
+    "etiqueta": "Hora de inicio",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "medico_indica",
+    "etiqueta": "Nombre completo del médico que indica la transfusión",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "realiza",
+    "etiqueta": "Nombre completo de quien realiza la transfusión",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "_trans",
+    "etiqueta": "Transfusional",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "trans_ta",
+    "etiqueta": "Presión arterial (durante)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "trans_fc",
+    "etiqueta": "Frecuencia cardiaca (durante)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "lpm",
+    "min": 20,
+    "max": 250
+   },
+   {
+    "campo": "trans_temp",
+    "etiqueta": "Temperatura (durante)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "°C",
+    "min": 30,
+    "max": 43
+   },
+   {
+    "campo": "_post",
+    "etiqueta": "Post-transfusional",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "post_ta",
+    "etiqueta": "Presión arterial (post)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "post_fc",
+    "etiqueta": "Frecuencia cardiaca (post)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "lpm",
+    "min": 20,
+    "max": 250
+   },
+   {
+    "campo": "post_temp",
+    "etiqueta": "Temperatura (post)",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "°C",
+    "min": 30,
+    "max": 43
+   },
+   {
+    "campo": "volumen",
+    "etiqueta": "Volumen transfundido",
+    "tipo": "numero",
+    "requerido": true,
+    "unidad": "ml",
+    "min": 0,
+    "max": 5000
+   },
+   {
+    "campo": "hora_termino",
+    "etiqueta": "Hora de término",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "reaccion",
+    "etiqueta": "¿Se presentó reacción transfusional?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí (se suspendió, se avisó al médico y al banco de sangre)"
+    ]
+   },
+   {
+    "campo": "observaciones",
+    "etiqueta": "Observaciones y estado general del paciente",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 21,
+  "activo": true
+ },
+ {
+  "clave": "cirugia_segura",
+  "nombre": "Cirugía segura (lista de verificación)",
+  "numeral_nom": "OMS",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "_entrada",
+    "etiqueta": "Antes de la inducción de la anestesia",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "confirmado",
+    "etiqueta": "El cirujano, el anestesiólogo y enfermería, en presencia del paciente, han confirmado",
+    "tipo": "casillas",
+    "requerido": true,
+    "opciones": [
+     "Su identidad",
+     "El sitio quirúrgico",
+     "El procedimiento quirúrgico",
+     "Su consentimiento"
+    ]
+   },
+   {
+    "campo": "sitio_marcado",
+    "etiqueta": "¿Enfermería confirmó con el cirujano que esté marcado el sitio quirúrgico?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No procede"
+    ]
+   },
+   {
+    "campo": "asepsia",
+    "etiqueta": "El cirujano confirmó la asepsia en el sitio quirúrgico",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No"
+    ]
+   },
+   {
+    "campo": "control_anestesia",
+    "etiqueta": "El anestesiólogo completó el control de la seguridad de la anestesia (medicamentos, equipo y riesgo anestésico)",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No"
+    ]
+   },
+   {
+    "campo": "oximetro",
+    "etiqueta": "El anestesiólogo colocó y comprobó que funcione el oxímetro de pulso",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No"
+    ]
+   },
+   {
+    "campo": "alergias",
+    "etiqueta": "¿Alergias conocidas?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí"
+    ]
+   },
+   {
+    "campo": "via_aerea",
+    "etiqueta": "¿Vía aérea difícil y/o riesgo de aspiración?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí, y se cuenta con material, equipo y ayuda disponible"
+    ]
+   },
+   {
+    "campo": "hemorragia",
+    "etiqueta": "¿Riesgo de hemorragia en adultos >500 ml (niños >7 ml/kg)?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí, y se ha previsto la disponibilidad de líquidos y dos vías centrales"
+    ]
+   },
+   {
+    "campo": "hemoderivados",
+    "etiqueta": "¿Posible necesidad de hemoderivados y soluciones disponibles?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí, y ya se ha realizado el cruce de sangre"
+    ]
+   },
+   {
+    "campo": "_pausa",
+    "etiqueta": "Antes de la incisión cutánea",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "presentacion",
+    "etiqueta": "El circulante identificó a cada miembro del equipo quirúrgico (nombre y función)",
+    "tipo": "casillas",
+    "requerido": true,
+    "opciones": [
+     "Cirujano",
+     "Ayudante de cirujano",
+     "Anestesiólogo",
+     "Instrumentista",
+     "Otros"
+    ]
+   },
+   {
+    "campo": "confirmacion_verbal",
+    "etiqueta": "El cirujano confirmó de manera verbal con el anestesiólogo y enfermería",
+    "tipo": "casillas",
+    "requerido": true,
+    "opciones": [
+     "Paciente correcto",
+     "Procedimiento correcto",
+     "Sitio quirúrgico",
+     "En órgano bilateral, marcó derecho o izquierdo",
+     "En estructura múltiple, especificó el nivel",
+     "Posición correcta del paciente"
+    ]
+   },
+   {
+    "campo": "profilaxis",
+    "etiqueta": "¿Se aplicó la profilaxis antibiótica conforme a las indicaciones médicas?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No",
+     "No procede"
+    ]
+   },
+   {
+    "campo": "imagen",
+    "etiqueta": "¿Se cuenta con los estudios de imagen que se requieren?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Sí",
+     "No procede"
+    ]
+   },
+   {
+    "campo": "eventos_criticos",
+    "etiqueta": "Previsión de eventos críticos informada",
+    "tipo": "casillas",
+    "requerido": false,
+    "opciones": [
+     "Cirujano: pasos críticos o no sistematizados",
+     "Cirujano: duración de la operación",
+     "Cirujano: pérdida de sangre prevista",
+     "Anestesiólogo: riesgo o enfermedad que pueda complicar la cirugía",
+     "Enfermería: fecha y método de esterilización del equipo",
+     "Enfermería: problemas con el instrumental, los equipos y el conteo"
+    ]
+   },
+   {
+    "campo": "_salida",
+    "etiqueta": "Antes de que el paciente salga de quirófano",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "confirmacion_salida",
+    "etiqueta": "Se confirmó verbalmente",
+    "tipo": "casillas",
+    "requerido": true,
+    "opciones": [
+     "El nombre del procedimiento realizado",
+     "El recuento completo de instrumental, gasas y agujas",
+     "El etiquetado de las muestras",
+     "Los problemas con el instrumental y los equipos"
+    ]
+   },
+   {
+    "campo": "recuperacion",
+    "etiqueta": "El cirujano y el anestesiólogo comentaron al personal de enfermería circulante",
+    "tipo": "casillas",
+    "requerido": true,
+    "opciones": [
+     "Los principales aspectos de la recuperación postoperatoria",
+     "El plan de tratamiento",
+     "Los riesgos del paciente"
+    ]
+   },
+   {
+    "campo": "eventos_adversos",
+    "etiqueta": "¿Ocurrieron eventos adversos?",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí"
+    ]
+   },
+   {
+    "campo": "evento_registrado",
+    "etiqueta": "Si ocurrió, ¿dónde se registró el evento adverso?",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "responsables_cirujanos",
+    "etiqueta": "Cirujano(s)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "responsables_anestesiologos",
+    "etiqueta": "Anestesiólogo(s)",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "responsables_enfermeria",
+    "etiqueta": "Personal de enfermería",
+    "tipo": "texto",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 22,
+  "activo": true
+ },
+ {
+  "clave": "enf_preoperatoria",
+  "nombre": "Nota preoperatoria de enfermería",
+  "numeral_nom": "9.1",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "cirugia_programada",
+    "etiqueta": "Cirugía programada",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "hora",
+    "etiqueta": "Hora",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "condicion_inicial",
+    "etiqueta": "Condición inicial",
+    "tipo": "texto_largo",
+    "requerido": true
+   },
+   {
+    "campo": "hora_inicio_anestesia",
+    "etiqueta": "Hora de inicio de anestesia",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "tipo_anestesia",
+    "etiqueta": "Tipo de anestesia",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "hora_asepsia",
+    "etiqueta": "Hora de asepsia",
+    "tipo": "hora",
+    "requerido": false
+   },
+   {
+    "campo": "asepsia",
+    "etiqueta": "Asepsia",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Yodopovidona",
+     "Clorhexidina",
+     "Alcohol",
+     "Otra"
+    ]
+   },
+   {
+    "campo": "asepsia_otros",
+    "etiqueta": "Otros",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "piel_inicial",
+    "etiqueta": "Valoración de la piel inicial (zonas con lesión)",
+    "tipo": "zonas",
+    "requerido": false
+   },
+   {
+    "campo": "piel_inicial_obs",
+    "etiqueta": "Descripción de las lesiones de piel",
+    "tipo": "texto",
+    "requerido": false
+   }
+  ],
+  "version": 1,
+  "orden": 23,
+  "activo": true
+ },
+ {
+  "clave": "enf_transoperatoria",
+  "nombre": "Nota transoperatoria de enfermería",
+  "numeral_nom": "9.1",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "sala",
+    "etiqueta": "Sala",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "hora_inicio_cirugia",
+    "etiqueta": "Hora de inicio de cirugía",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "hora_termino_cirugia",
+    "etiqueta": "Hora de término de cirugía",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "imagenologia",
+    "etiqueta": "Imagenología",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "incidentes",
+    "etiqueta": "Incidentes",
+    "tipo": "texto_largo",
+    "requerido": false
+   },
+   {
+    "campo": "_equipo",
+    "etiqueta": "Equipo quirúrgico",
+    "tipo": "seccion"
+   },
+   {
+    "campo": "cirujano",
+    "etiqueta": "Cirujano",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "anestesiologo",
+    "etiqueta": "Anestesiólogo",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "instrumentista",
+    "etiqueta": "Instrumentista",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "especialistas",
+    "etiqueta": "Otros especialistas (traumatólogo, neurocirujano, maxilofacial, gastroenterólogo, oncólogo, ginecólogo, bariatra)",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "circulante",
+    "etiqueta": "Circulante",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "circulantes_otros",
+    "etiqueta": "Circulante 2 y 3",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "ayudantes",
+    "etiqueta": "Primer, segundo y tercer ayudante",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "nota",
+    "etiqueta": "Nota transoperatoria",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 24,
+  "activo": true
+ },
+ {
+  "clave": "enf_postoperatoria",
+  "nombre": "Nota postoperatoria de enfermería",
+  "numeral_nom": "9.1",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "hora_termino_anestesia",
+    "etiqueta": "Hora de término de anestesia",
+    "tipo": "hora",
+    "requerido": true
+   },
+   {
+    "campo": "cirugia_realizada",
+    "etiqueta": "Cirugía realizada",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "tipo_cirugia",
+    "etiqueta": "Tipo de cirugía",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "Limpia",
+     "Limpia-contaminada",
+     "Contaminada",
+     "Sucia"
+    ]
+   },
+   {
+    "campo": "pieza_patologica",
+    "etiqueta": "Pieza patológica",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí"
+    ]
+   },
+   {
+    "campo": "piel_final",
+    "etiqueta": "Valoración final de la piel (zonas con lesión)",
+    "tipo": "zonas",
+    "requerido": false
+   },
+   {
+    "campo": "piel_final_obs",
+    "etiqueta": "Descripción de las lesiones de piel",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "medidas_caidas",
+    "etiqueta": "Medidas para la prevención de riesgo de caídas (en quirófano y recuperación el riesgo siempre es alto)",
+    "tipo": "casillas",
+    "requerido": true,
+    "opciones": [
+     "Barandales de cama o camilla elevados",
+     "Vigilado por el personal del área",
+     "Se colocaron sujetadores",
+     "Se aseguró al paciente antes del cambio de cama o camilla",
+     "Se aseguró al paciente antes de cambiar de posición o mover la mesa quirúrgica"
+    ]
+   },
+   {
+    "campo": "nota",
+    "etiqueta": "Nota de recuperación",
+    "tipo": "texto_largo",
+    "requerido": true
+   }
+  ],
+  "version": 1,
+  "orden": 25,
+  "activo": true
+ },
+ {
+  "clave": "enf_cuidados",
+  "nombre": "Cuidados postquirúrgicos",
+  "numeral_nom": "9.1",
+  "area": "enfermeria",
+  "campos": [
+   {
+    "campo": "dieta",
+    "etiqueta": "Dieta",
+    "tipo": "texto",
+    "requerido": true
+   },
+   {
+    "campo": "drenaje",
+    "etiqueta": "Drenaje",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí"
+    ]
+   },
+   {
+    "campo": "drenaje_detalle",
+    "etiqueta": "Detalle del drenaje",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "sonda",
+    "etiqueta": "Sonda",
+    "tipo": "opciones",
+    "requerido": true,
+    "opciones": [
+     "No",
+     "Sí"
+    ]
+   },
+   {
+    "campo": "sonda_detalle",
+    "etiqueta": "Detalle de la sonda",
+    "tipo": "texto",
+    "requerido": false
+   },
+   {
+    "campo": "observaciones",
+    "etiqueta": "Observaciones (otros)",
+    "tipo": "texto_largo",
+    "requerido": false
+   }
+  ],
+  "version": 1,
+  "orden": 26,
+  "activo": true
+ }
+]

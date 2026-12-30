@@ -1,0 +1,12 @@
+INSERT INTO `cat_dietas` (`id_dieta`, `dieta`, `dieta_activo`) VALUES (1,'AYUNO','SI'),
+(2,'BLANDA','SI'),
+(3,'BLANDA E HIPOSÓDICA','SI'),
+(4,'DIETA DE PRUEBA FASE 2','SI'),
+(5,'ENTERAL','SI'),
+(6,'HIPOSÓDICA','SI'),
+(7,'LÍQUIDA','SI'),
+(8,'LÍQUIDOS CLAROS','SI'),
+(9,'NORMAL','SI'),
+(10,'PACIENTE DIABÉTICO','SI'),
+(11,'PACIENTE RENAL','SI'),
+(12,'PAPILLA','SI');
